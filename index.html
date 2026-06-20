@@ -1,0 +1,344 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>HIGH VISION | PRESTIGE TATTOO ARTISTRY</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;700;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d0d0d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #990000;
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(229, 226, 225, 0.3);
+            color: transparent;
+        }
+        .hover-reveal-image {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .portfolio-card:hover .hover-reveal-image {
+            transform: scale(1.05);
+        }
+    </style>
+<!-- Tailwind Config Injection -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#e6bdb8",
+                        "blood-red": "#990000",
+                        "ink-black": "#050505",
+                        "surface-tint": "#ffb4ab",
+                        "on-secondary-fixed-variant": "#5f4108",
+                        "primary-fixed": "#ffdad6",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed-variant": "#00497c",
+                        "outline-variant": "#5c403c",
+                        "antique-gold": "#8C6D31",
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "background": "#131313",
+                        "on-surface": "#e5e2e1",
+                        "secondary-fixed-dim": "#ecbf7c",
+                        "on-tertiary": "#003258",
+                        "primary": "#ffb4ab",
+                        "tertiary": "#9ecaff",
+                        "on-tertiary-fixed": "#001d36",
+                        "on-tertiary-container": "#e7f0ff",
+                        "surface": "#131313",
+                        "surface-bright": "#3a3939",
+                        "on-secondary-container": "#ddb16f",
+                        "secondary-container": "#62430a",
+                        "error-container": "#93000a",
+                        "primary-container": "#d42020",
+                        "surface-container": "#201f1f",
+                        "inverse-on-surface": "#313030",
+                        "charcoal-surface": "#1A1A1A",
+                        "secondary-fixed": "#ffddaf",
+                        "tertiary-fixed": "#d1e4ff",
+                        "on-primary": "#690005",
+                        "tertiary-container": "#0070ba",
+                        "secondary": "#ecbf7c",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "on-secondary": "#442c00",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#93000a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline": "#ac8884",
+                        "surface-container-highest": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-container": "#ffebe8",
+                        "tertiary-fixed-dim": "#9ecaff",
+                        "on-secondary-fixed": "#281800",
+                        "on-primary-fixed": "#410002",
+                        "inverse-primary": "#bf0813"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "stack-lg": "64px",
+                        "margin-desktop": "80px",
+                        "container-max": "1440px",
+                        "margin-mobile": "20px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "label-caps": ["Inter"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "900"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface selection:bg-blood-red selection:text-white overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-surface-variant">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<div class="font-display-lg text-[24px] md:text-headline-lg text-on-surface tracking-tighter uppercase">
+                HIGH <span class="text-blood-red">VISION</span>
+</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-label-caps text-label-caps text-blood-red border-b-2 border-blood-red pb-1" href="#">HOME</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-all duration-300" href="#">PORTFOLIO</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-all duration-300" href="#">ARTISTS</a>
+
+</div>
+
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden transition-all duration-1000 ease-out">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<div class="w-full h-full bg-cover bg-center bg-no-repeat" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA4oHPXST7jO3Jc9A0Q1jZ365x9LD4TkwVFq4xk4E7O63otq7s5QHPv-lm7nzU51sO6Hb51vYpRsYW8a_s08WzCCLb3AoJ3rWpZHwYYXo7q4C6Ad40NM9ABCQm2MuMWsqmtmlgdd-1B2oiVu4UxM9aNabxQiJKbMK5ckLHKIQaNT7-EiS88ZPRIxiW20ARW3feIZH-6f_YKObDyZUugMBQXOmvYxbUmELUSYbKvKhQySnoi8MgKpe1AbNEvDnQeY5K3GxVfdIv5iAM&quot;);"></div>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<p class="font-label-caps text-label-caps text-blood-red mb-4 tracking-[0.3em] uppercase">The Medium is the Skin</p>
+<h1 class="font-display-lg text-4xl md:text-display-lg uppercase leading-tight mb-8">
+                    WE DO NOT JUST TATTOO.<br>
+<span class="text-stroke">WE CREATE LEGACY.</span>
+</h1>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="w-full md:w-auto bg-blood-red text-white font-label-caps text-label-caps px-12 py-4 text-lg hover:bg-red-700 transition-colors">BOOK NOW&nbsp;</button>
+<button class="w-full md:w-auto border border-antique-gold text-antique-gold font-label-caps text-label-caps px-12 py-4 text-lg hover:bg-antique-gold hover:text-ink-black transition-all">
+                        VIEW GALLERY
+                    </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase tracking-widest">SCROLL</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-blood-red to-transparent"></div>
+</div>
+</section>
+<!-- Our Story / Philosophy Section -->
+<section class="py-stack-lg bg-surface-container-lowest transition-all duration-1000 ease-out">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-12 gap-12 items-center"><div class="md:col-span-5 overflow-hidden border border-outline-variant">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWL0v8B6vvIs8pOo1O9a-akwMk9dFjD1zTHjJ3iWJVf6fluQoFp1RCANjZJ0Floa-m03GHh149Y9SwmpHGhC8v6ApTbz8RPXEFJUC43qwtvX7OCpUrB5Zy4CGVULjQ7jTBm-Vm3-s9K5R-SkZmMxDYVhY1dDp4qZiNijTJS_k4tKJw9wu5njl4H9NxJkTrAVT-eQof4u7l0SgK4N6PmwJrwvJJKiGjsH0xxy0ROvuH3P-eTxvhiT2KMWL-BlvPEjq7TwG085cVYQU" alt="Tattoo artist at work" class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000">
+</div>
+<div class="md:col-span-7 md:pl-12">
+    <h2 class="font-headline-xl text-headline-xl mb-8 uppercase">A DISCIPLINED <br><span class="text-blood-red">REBELLION</span></h2>
+    <div class="space-y-6 max-w-xl">
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Founded in the depths of the underground and refined by the standards of fine art, High Vision is more than a studio—it is a sanctuary for those who view their bodies as a canvas for the extraordinary.
+        </p>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Every needle stroke is an intentional act of artistry. We avoid the trends of the masses to focus on bespoke pieces that defy time. Here, the craftsmanship of the old world meets the vision of the new.
+        </p>
+        <div class="pt-6">
+            <a class="group inline-flex items-center gap-4 font-label-caps text-label-caps text-antique-gold hover:text-white transition-colors" href="#">
+                LEARN OUR PROCESS
+                <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+            </a>
+        </div>
+    </div>
+</div></div>
+</section>
+<!-- Featured Portfolio Bento Grid -->
+<section class="py-stack-lg bg-background transition-all duration-1000 ease-out">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<p class="font-label-caps text-label-caps text-blood-red mb-2 uppercase">Selected Works</p>
+<h2 class="font-headline-xl text-headline-xl uppercase">PORTFOLIO <span class="italic text-on-surface-variant font-normal">01-04</span></h2>
+</div>
+<button class="font-label-caps text-label-caps border-b border-on-surface pb-1 hover:text-blood-red hover:border-blood-red transition-all">VIEW ALL WORKS</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-[1200px] md:h-[800px]">
+<!-- Item 1: Large Featured -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden border border-outline-variant"><div class="w-full h-full hover-reveal-image" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuByi1jI7vl1WPmQbK7k3qrRskmwbGz9MLT2NjMxzk9qYScGPuG0l_1YEYUFImKiTR8-K_e0n4uSV0s_lm9NtUhtwisghmPg82Lc8MhTuen3abO8G4s0_RibtzjpdMdSDdrr3bAzlVt5kSxbuoDCd6vAamO9EQiOIuRCzv6vMry5PUkz4CA5jd5yFFytSoWadkpeB87QkrfeNDW5YjiGYtW9azCpbuRLeu0o2Un0d7mRrFri7iSoS83_kNvFnfg4nXCBBPhvPb62elM&quot;); background-size: cover; background-position: center center;"></div></div>
+<!-- Item 2 -->
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden border border-outline-variant">
+<div class="absolute inset-0 bg-ink-black/20 group-hover:bg-ink-black/40 transition-all z-10"></div>
+<div class="w-full h-full hover-reveal-image" data-alt="Detailed blackwork sleeve tattoo featuring geometric patterns merged with organic snake forms. The design is bold and stark against the skin, captured in a sharp, editorial style. The lighting is cool and professional, reflecting a high-end art gallery aesthetic. Every line is crisp and deliberate, showcasing the studio's technical mastery in a minimalist-brutalist environment." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDmWRBP5c1IgyXaUYPJ6jqkI51Vme7r3dhaNQr5vZo5lMRq0gAZxqbh8vEZD3NpoFqD2o8gHjY4XcCzNwFYopb_iKk699tEl9EB5uJfZYqGl6beJvDzXYtEoxe64w31AXnZssCC130Ec8mWmhshtnmMPRLg-Q_Sku8m2UqnsYjA0MNfc1tnsWak8F2luErNeh7lhOTAGKEjKYNlYBHSveiRxXEqBHeq_EEFzQj-TgKBpKrIqS5qMs1l4naHsr9pjN-WfH7uPSPc1Uhg3g&quot;);"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 z-20 translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all">
+<h3 class="font-headline-lg text-headline-lg uppercase">SERPENTINE FLOW</h3>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden border border-outline-variant">
+<div class="w-full h-full hover-reveal-image" data-alt="A delicate yet bold fine-line tattoo of a skeletal hand holding a wilted rose. The ink is masterfully applied with varying line weights, creating depth and dimension on a dark skin tone. The lighting is moody and artistic, focusing on the texture of the ink and the skin. The background is a blurred studio setting with deep charcoal tones." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDA-HCNBf2vxmiu5PgJd7n3neVb-EUxNpXx8mydJym3TxcYikaAcp3e_9Obbq2KaDqhIMJjvPDaPTah3dSsJT5LQe0LPJIUgUSkNVNMi5QFVt1pJQDCPf1aeb0WhFxlAIxJHsryvtpgF1dExOVl68KUh_64W1IRDuufd6fukMt15v5RKhECPygtsTw9Ad_HGO39EjGOhxFYD4fuWBHrvjbD24Sh14i7UaGtluAugwNfiRtf58mFQzf5fxQXjm5vdd6u0JS-5d-_gORFYg&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-ink-black to-transparent opacity-60"></div>
+</div>
+<!-- Item 4 -->
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden border border-outline-variant">
+<div class="w-full h-full hover-reveal-image" data-alt="A striking portrait tattoo in black and grey realism, depicting a classical sculpture with a modern twist of blood-red paint dripping from the eyes. The piece is hyper-detailed, capturing the texture of marble and the fluidity of the red pigment. Set in a dark, atmospheric environment, it feels like a piece of high-end fashion editorial art." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCpeKF-Zr0ct_veP6iS_4qmocw1vYRiqfSOMCTWp9hmtkx5nEoWRey34RMw8sAOxnnhejmPBO54iTX0W38n6DPSlJbN92-Sb0GqQYDcZpJtA-ReXMQnc0fEV8Cx3SrbF2xylVdoD_H0BGyX-eOcxYebYu1CMERLorAFlZpc_2Pe8IiOwik0g62S8PGy26NgZ1AMJRkeAuo5-9EqbnYMUFXcpgz5tnOMxQgHJw_2iP_1G-HgeXtZ4gCpHu6DO1_wWnMc5YUJTqInSfRteg&quot;);"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-ink-black to-transparent opacity-60"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking CTA Section -->
+<section class="relative py-24 md:py-32 overflow-hidden border-t border-b border-outline-variant transition-all duration-1000 ease-out">
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-blood-red/5 skew-x-12 translate-x-20"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center relative z-10">
+<h2 class="font-display-lg text-4xl md:text-6xl uppercase mb-8 leading-none">
+                    YOUR CANVAS IS <br>
+<span class="text-blood-red">AWAITING.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+                    Our waitlist is curated to ensure every project receives the obsessive attention to detail it deserves. Book your consultation today to begin the transformation.
+                </p>
+<div class="flex flex-col items-center gap-4">
+<button class="bg-blood-red text-white font-label-caps text-label-caps px-16 py-5 text-xl hover:scale-105 transition-all shadow-lg shadow-blood-red/20">
+                        BOOK A CONSULTATION
+                    </button>
+<p class="font-label-caps text-[10px] text-on-surface-variant uppercase mt-4">will get in touch with you soon.</p>
+</div>
+</div>
+</section>
+<!-- Studio Stats / Atmosphere -->
+<section class="py-stack-lg bg-surface-container-lowest border-b border-outline-variant transition-all duration-1000 ease-out">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 text-center"><div class="md:col-span-5 overflow-hidden border border-outline-variant">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWL0v8B6vvIs8pOo1O9a-akwMk9dFjD1zTHjJ3iWJVf6fluQoFp1RCANjZJ0Floa-m03GHh149Y9SwmpHGhC8v6ApTbz8RPXEFJUC43qwtvX7OCpUrB5Zy4CGVULjQ7jTBm-Vm3-s9K5R-SkZmMxDYVhY1dDp4qZiNijTJS_k4tKJw9wu5njl4H9NxJkTrAVT-eQof4u7l0SgK4N6PmwJrwvJJKiGjsH0xxy0ROvuH3P-eTxvhiT2KMWL-BlvPEjq7TwG085cVYQU" alt="Tattoo artist at work" class="w-full h-full object-cover hover:scale-105 transition-transform duration-1000">
+</div>
+<div class="md:col-span-7 md:pl-12">
+    <h2 class="font-headline-xl text-headline-xl mb-8 uppercase">A DISCIPLINED <br><span class="text-blood-red">REBELLION</span></h2>
+    <div class="space-y-6 max-w-xl">
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Founded in the depths of the underground and refined by the standards of fine art, High Vision is more than a studio—it is a sanctuary for those who view their bodies as a canvas for the extraordinary.
+        </p>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+            Every needle stroke is an intentional act of artistry. We avoid the trends of the masses to focus on bespoke pieces that defy time. Here, the craftsmanship of the old world meets the vision of the new.
+        </p>
+        <div class="pt-6">
+            <a class="group inline-flex items-center gap-4 font-label-caps text-label-caps text-antique-gold hover:text-white transition-colors" href="#">
+                LEARN OUR PROCESS
+                <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+            </a>
+        </div>
+    </div>
+</div></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-16">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-outline-variant pb-12 mb-12 gap-8">
+<div class="font-display-lg text-headline-lg text-blood-red uppercase">HIGH VISION</div>
+<div class="flex flex-wrap gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-colors" href="#">FACEBOOK</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-colors" href="#">TERMS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-blood-red transition-colors" href="#">PRIVACY</a>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-12 mb-12">
+<div>
+<h4 class="font-label-caps text-label-caps text-antique-gold mb-4 uppercase">The Studio</h4>
+<p class="font-body-md text-on-surface-variant">Ground floor, Shivraj apartment, Flat No - 5, Khopat, Hans Nagar, Thane, Maharashtra.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-antique-gold mb-4 uppercase">Inquiries</h4>
+<p class="font-body-md text-on-surface-variant">akash.3737@gmail.com<br><span class="T286Pc" data-sfc-cp="" jsaction="" jscontroller="fly6D#d5Qebf" data-sfc-root="ep" jsuid="yLc9R_1c" data-sfc-cb="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);" style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; margin: 0px; border-bottom: 0px rgb(10, 10, 10);"><span class="yADgie" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);" style="margin: 0px; border-bottom: 0px rgb(10, 10, 10);">&nbsp;+91-95272-98132</span><!--TgQPHd||[]--></span>&nbsp;</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-antique-gold mb-4 uppercase">Hours</h4>
+<p class="font-body-md text-on-surface-variant">TUE - SAT: 11:00 AM - 08:00 PM<br>SUN - MON: BY APPOINTMENT</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 opacity-60">
+<p class="font-body-md text-[12px]">© 2024 HIGH VISION TATTOO STUDIO. ALL RIGHTS RESERVED.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blood-red animate-pulse"></span>
+<span class="font-label-caps text-[10px] uppercase">Studio Status: Online &amp; Accepting Requests</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Simple Hover Interactivity -->
+<script>
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mouseenter', () => {
+                // Potential for haptic feedback or sound effect trigger
+            });
+        });
+
+        // Basic Intersection Observer for fade-ins
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'ease-out');
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
